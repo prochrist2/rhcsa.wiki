@@ -1,0 +1,21 @@
+http://mirror.kakao.com/centos/8-stream/BaseOS/x86_64/os/
+
+http://mirror.kakao.com/centos/8-stream/AppStream/x86_64/os/
+
+
+[root@centos8 yum.repos.d]# pwd
+/etc/yum.repos.d
+[root@centos8 yum.repos.d]# cat redhat.repo 
+[BaseOS]
+name=BaseOS
+baseurl=http://mirror.kakao.com/centos/8-stream/BaseOS/x86_64/os/
+enabled=1
+gpgcheck=1
+gpgkey=http://mirror.kakao.com/centos/RPM-GPG-KEY-CentOS-Official
+[AppStream]
+name=AppStream
+baseurl=http://mirror.kakao.com/centos/8-stream/AppStream/x86_64/os/
+enabled=1
+gpgcheck=1
+gpgkey=http://mirror.kakao.com/centos/RPM-GPG-KEY-CentOS-Official
+[root@centos8 yum.repos.d]# 
